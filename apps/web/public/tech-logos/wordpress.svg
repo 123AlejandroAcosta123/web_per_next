@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 96" role="img" aria-labelledby="title">
+  <title id="title">WordPress</title>
+  <rect width="260" height="96" rx="18" fill="none"/>
+  <circle cx="48" cy="48" r="28" fill="none" stroke="#f8f5ec" stroke-width="5"/>
+  <path fill="#f8f5ec" d="M29 38h8l7 22 5-16-2-6h8l8 22 6-22h7L65 68h-8l-7-20-6 20h-8L29 38z"/>
+  <text x="92" y="56" fill="#f8f5ec" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800">WordPress</text>
+</svg>

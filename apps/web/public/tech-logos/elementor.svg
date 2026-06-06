@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 96" role="img" aria-labelledby="title">
+  <title id="title">Elementor</title>
+  <rect width="250" height="96" rx="18" fill="none"/>
+  <circle cx="48" cy="48" r="29" fill="#92003b"/>
+  <rect x="36" y="32" width="7" height="32" rx="2" fill="#f8f5ec"/>
+  <rect x="50" y="32" width="16" height="7" rx="2" fill="#f8f5ec"/>
+  <rect x="50" y="45" width="16" height="7" rx="2" fill="#f8f5ec"/>
+  <rect x="50" y="58" width="16" height="7" rx="2" fill="#f8f5ec"/>
+  <text x="92" y="56" fill="#f8f5ec" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800">Elementor</text>
+</svg>

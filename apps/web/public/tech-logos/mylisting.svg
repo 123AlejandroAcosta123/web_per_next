@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 250 96" role="img" aria-labelledby="title">
+  <title id="title">MyListing</title>
+  <rect width="250" height="96" rx="18" fill="none"/>
+  <rect x="22" y="22" width="54" height="54" rx="16" fill="#101010" stroke="#f8f5ec" stroke-width="3"/>
+  <path d="M37 61V36h6l7 11 7-11h6v25h-7V48l-6 9-6-9v13h-7z" fill="#f8f5ec"/>
+  <text x="94" y="56" fill="#f8f5ec" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800">MyListing</text>
+</svg>
